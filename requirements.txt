@@ -1,0 +1,8 @@
+python-telegram-bot[job-queue]
+Pillow
+requests
+python-whois
+dnspython
+phonenumbers
+shodan
+pycountry
